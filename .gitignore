@@ -1,0 +1,10 @@
+# MATLAB 编辑器和本地运行产物
+*.asv
+*.m~
+slprj/
+tmp/
+
+# 桌面应用临时文件
+~$*
+.DS_Store
+Thumbs.db
